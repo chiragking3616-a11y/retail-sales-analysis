@@ -1,13 +1,13 @@
-# 📊 Retail Sales Analysis
+# Retail Sales Analysis
 
 An end-to-end retail sales analytics project that demonstrates data cleaning, exploratory analysis, KPI reporting, and interactive dashboard development using Python (Pandas) and Tableau.
 
 ---
-## 🎯 Objective
+## Objective
 
 Analyze retail sales data to uncover business insights, evaluate regional and category performance, identify high-profit and loss-making products, and build interactive dashboards for decision-making.
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates a complete data analytics workflow:
 
@@ -19,7 +19,7 @@ This project demonstrates a complete data analytics workflow:
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Python
 - Pandas
@@ -28,14 +28,14 @@ This project demonstrates a complete data analytics workflow:
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 - Sample Superstore Dataset
 - Cleaned using Python before visualization
 
 ---
 
-## 📈 Key Business Insights
+## Key Business Insights
 
 - West region generated the highest sales.
 - Technology was the highest-performing category.
@@ -45,7 +45,7 @@ This project demonstrates a complete data analytics workflow:
 
 ---
 
-## 📊 Dashboards
+## Dashboards
 
 ### Retail Sales Performance Dashboard
 
@@ -59,7 +59,7 @@ This project demonstrates a complete data analytics workflow:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Retail Sales Analysis
@@ -80,7 +80,7 @@ Retail Sales Analysis
 
 ---
 
-## 🚀 Skills Demonstrated
+## Skills Demonstrated
 
 - Data Cleaning
 - Exploratory Data Analysis
@@ -92,7 +92,7 @@ Retail Sales Analysis
 
 ---
 
-## 👤 Author
+## Author
 
 **Chirag Kingrani**
 
